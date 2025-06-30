@@ -1,0 +1,9 @@
+{
+  "name": "Basiq360Chat",
+  "slug": "Basiq360Chat",
+  "extra": {
+    "eas": {
+      "projectId": "712536a0-9b24-41ae-895c-b4ca2bf3b9e2"
+    }
+  }
+}
