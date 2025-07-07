@@ -1,3 +1,6 @@
+if (__DEV__) {
+  require('../ReactotronConfig');
+}
 import React from 'react';
 import { Dimensions, EmitterSubscription, Linking } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';

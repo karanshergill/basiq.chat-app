@@ -267,7 +267,7 @@ class Sidebar extends Component<ISidebarProps, ISidebarState> {
 					backgroundColor={this.currentItemKey === 'SettingsStackNavigator' ? themes[theme!].strokeLight : undefined}
 					testID='sidebar-settings'
 				/>
-				{this.renderAdmin()}
+				{/* {this.renderAdmin()} */}
 			</>
 		);
 	};

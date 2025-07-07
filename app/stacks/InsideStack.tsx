@@ -243,7 +243,7 @@ const DrawerNavigator = () => {
 			<Drawer.Screen name='ChatsStackNavigator' component={ChatsStackNavigator} />
 			<Drawer.Screen name='ProfileStackNavigator' component={ProfileStackNavigator} />
 			<Drawer.Screen name='SettingsStackNavigator' component={SettingsStackNavigator} />
-			<Drawer.Screen name='AdminPanelStackNavigator' component={AdminPanelStackNavigator} />
+			{/* <Drawer.Screen name='AdminPanelStackNavigator' component={AdminPanelStackNavigator} /> */}
 			<Drawer.Screen name='AccessibilityStackNavigator' component={AccessibilityStackNavigator} />
 		</Drawer.Navigator>
 	);

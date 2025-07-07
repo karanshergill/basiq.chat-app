@@ -132,6 +132,7 @@
 		"react-native-vector-icons": "9.2.0",
 		"react-native-webview": "11.26.1",
 		"react-redux": "8.0.5",
+		"reactotron-react-native": "^5.1.14",
 		"reanimated-tab-view": "^0.3.0",
 		"redux": "4.2.0",
 		"redux-immutable-state-invariant": "2.1.0",
