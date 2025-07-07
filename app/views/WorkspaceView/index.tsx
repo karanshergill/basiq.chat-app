@@ -1,5 +1,5 @@
 import React, { useLayoutEffect } from 'react';
-import { Text, View } from 'react-native';
+import { Image, Text, View } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { CompositeNavigationProp } from '@react-navigation/core';
@@ -79,7 +79,16 @@ const WorkspaceView = () => {
 		<FormContainer testID='workspace-view'>
 			<FormContainerInner>
 				<View style={styles.alignItemsCenter}>
-					<ServerAvatar url={server} image={Assets_favicon_512?.url ?? Assets_favicon_512?.defaultUrl} />
+					<Image
+						style={{
+							alignSelf: 'center',
+							width: 220,
+							height: 30,
+							marginBottom: 32
+						}}
+						source={require('../../static/images/logo_with_name.png')}
+
+					/>
 					<Text style={[styles.serverName, { color: colors.fontTitlesLabels }]}>{Site_Name}</Text>
 					<Text style={[styles.serverUrl, { color: colors.fontSecondaryInfo }]}>{Site_Url}</Text>
 				</View>
