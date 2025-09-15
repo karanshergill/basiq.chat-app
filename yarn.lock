@@ -8312,10 +8312,10 @@ expo-modules-core@2.4.0:
   dependencies:
     invariant "^2.2.4"
 
-expo-video-thumbnails@9.1.2:
-  version "9.1.2"
-  resolved "https://registry.yarnpkg.com/expo-video-thumbnails/-/expo-video-thumbnails-9.1.2.tgz#43b2b5f972da68be958f961544186e7593e713fc"
-  integrity sha512-4D/cu4uM80nO6lOvf4w4VuBHX7gvzbSiRM/mEcGRIe4L18b1ASeDp2jkXSphpk/5rerARa7+y8wq1YQcsiDF7A==
+expo-video-thumbnails@10.0.7:
+  version "10.0.7"
+  resolved "https://registry.yarnpkg.com/expo-video-thumbnails/-/expo-video-thumbnails-10.0.7.tgz#709c0a04588a08e5ae7591c4b926993d04c9dea5"
+  integrity sha512-pPZr2xq2DALWwZC/7M/OlIfVTAXXIFtEVvtE6BLqrtnDvlFNFvitItmsQ+Y483KS0LyMEAVrHVFVP4cIvVb9UQ==
 
 expo-web-browser@14.1.5:
   version "14.1.5"
